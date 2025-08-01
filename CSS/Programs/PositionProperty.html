@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All four Position Property</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        .box {
+            background-color:bisque;
+            margin: 10px;
+            height: 100px;
+            width: 100px;
+            border: 4px solid black;
+        }
+        #box1 {
+            position: static;
+            /* This is is static positon so we can not give top left etc attributes to this */
+        }
+
+        #box2 {
+            position: relative;
+            left: 50px;
+            /* here we can give these types of attributes because this is a relative element */
+        }
+
+        #box3 {
+            position: absolute;
+            top: 120px;
+            /* this is overlapping because it comes out of the screen and also it is positioned to the left corner of the screen */
+
+        }
+         
+        #box4 {
+            position: fixed;
+            top: 400px;
+            left: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box1" class="box">Static</div>
+    <div id="box2" class="box">Relative</div>
+    <div id="box3" class="box">Absolute</div>
+    <div id="box4" class="box">Fixed</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    <div class="box">box</div>
+    
+</body>
+</html>

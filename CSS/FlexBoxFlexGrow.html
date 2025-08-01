@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Grow: Flex Shrink</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            margin-top: 10px;
+        }
+        .container {
+            height: 300px;
+            width: 500px;
+            margin: 10px auto;
+            border: 4px solid black;
+            background-color: antiquewhite;
+            display: flex;
+        }
+        .box {
+            height: 100px;
+            width: 100px;
+            margin: 10px;
+            text-align: center;
+            border: 4px solid black;
+        }
+        #box1 {
+            background-color: red;
+        }
+        #box2 {
+            background-color: blue;
+        }
+        #box3 {
+            background-color: green;
+            flex-grow: 1;
+        }
+        #box4 {
+            background-color: yellow;
+            flex-grow: 2;
+        }
+        #box5 {
+            background-color: cyan;
+        }
+    </style>
+</head>
+<body>
+    <h1>Flex Grow: Flex Shrink</h1>
+    <div class="container">
+        <div id="box1" class="box">first</div>
+        <div id="box2" class="box">second</div>
+        <div id="box3" class="box">third</div>
+        <div id="box4" class="box">fourth</div>
+        <div id="box5" class="box">fifth</div>
+    </div>
+</body>
+</html>
